@@ -1,0 +1,75 @@
+
+# ==========================================
+# Build artifacts
+# ==========================================
+
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+compile_commands.json
+
+# ==========================================
+# Compiled binaries and libraries
+# ==========================================
+
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+
+# ==========================================
+# Debugging and profiling
+# ==========================================
+
+*.core
+core
+core.*
+*.gcda
+*.gcno
+*.gcov
+*.prof
+*.profraw
+*.profdata
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+logs/
+
+# ==========================================
+# Editor and IDE files
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# ==========================================
+# OS generated files
+# ==========================================
+
+Thumbs.db
+Desktop.ini
